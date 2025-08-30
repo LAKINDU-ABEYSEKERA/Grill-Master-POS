@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Roboto", sans-serif;
+
+}
+
+.login-page {
+  background: linear-gradient(to right, #2c3e50, #34495e);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.login-page .login-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-page .login-card h2 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.login-page .form-control {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+}
+
+.login-page .form-control::placeholder {
+  color: #ddd;
+}
+
+.login-page .btn-login {
+  background: linear-gradient(to right, #ff6f61, #d35400);
+  border: none;
+  font-weight: bold;
+  padding: 0.75rem;
+  border-radius: 30px;
+  width: 100%;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.login-page .btn-login:hover {
+ transition: 1s;
+  background: linear-gradient(to right, #d35400, #ff6f61);
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: rgb(0, 0, 0);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+}
+
+
+.sidebar .nav-link {
+  color: #bbb;
+  font-weight: 500;
+  padding: 12px 16px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(215, 174, 174, 0.1);
+  color: #fff;
+}
+
+.sidebar .nav-link.active {
+  background: linear-gradient(135deg, #ffae63, #f42626);
+  color: #fff;
+  font-weight: 600;
+}
+
+.logo {
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    height: 100%;
+    z-index: 1050;
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  line-height: 60px;
+}
+
+.btnEdit {
+   font-family: "Roboto", sans-serif;
+  border-style: none;
+  border-radius: 5px;
+  color: white;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+background: #6299bb; 
+}
+
+.btnEdit:hover{
+ padding-left: 10px;
+  transition: 1s;
+}
+
+.btnDelete {
+   font-family: "Roboto", sans-serif;
+  border-style: none;
+  border-radius: 5px;
+  color: rgb(255, 255, 255);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+  background:rgb(227, 8, 8);
+
+}
+
+.btnDelete:hover{
+ padding-right: 10px;
+  transition: 1s;
+}
+
+.btnCheckout{
+   font-family: "Roboto", sans-serif;
+  border-style: none;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 5px;
+  color: rgb(255, 255, 255);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+  background: linear-gradient(90deg, #00ff04, #cde52e);
+}
+
+.btnCheckout:hover{
+  padding-left: 20px;
+  transition: 1s;
+}
+.btnAddToCart{
+   font-family: "Roboto", sans-serif;
+    border-style: none;
+  border-radius: 10px;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+  background: linear-gradient(90deg, #00a2ff, #2ed3e5);
+
+}
+
+.btnAddToCart:hover{
+  padding-left: 20px;
+  transition: 1s;
+}
+
+.btnSave{
+   font-family: "Roboto", sans-serif;
+  border-style: none;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 5px;
+  color: rgb(255, 255, 255);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.326);
+  background: linear-gradient(90deg, #6ff2fb, #c2afd6);
+
+}
+
+.btnSave:hover{
+  padding-left: 20px;
+  transition: 1s;
+}

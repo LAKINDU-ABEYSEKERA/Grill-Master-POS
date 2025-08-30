@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grill Master Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  
+</head>
+
+<body>
+
+  <nav class="navbar navbar-dark bg-dark d-md-none">
+    <div class="container-fluid">
+      <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <span class="navbar-brand mb-0 h1">🔥 Grill Master</span>
+    </div>
+  </nav>
+
+  <div class="container-fluid">
+    <div class="row">
+      
+      <div class="offcanvas-md offcanvas-start bg-dark text-white col-md-3 col-lg-2 p-3 sidebar" tabindex="-1" id="sidebarMenu">
+        <a href="home.html" class="d-flex align-items-center mb-4 text-white text-decoration-none brand">
+          <span class="fs-4 fw-bold logo">🔥 Grill Master</span>
+        </a>
+
+        <ul class="nav nav-pills flex-column mb-auto">
+          <li class="nav-item">
+            <a href="shop.html" class="nav-link active text-white">
+              <i class="bi bi-house"></i> Shop
+            </a>
+          </li>
+          <li>
+            <a href="customers.html" class="nav-link text-white">
+              <i class="bi bi-people"></i> Customers
+            </a>
+          </li>
+          <li>
+            <a href="products.html" class="nav-link text-white">
+              <i class="bi bi-box-seam"></i> Products
+            </a>
+          </li>
+          <li>
+            <a href="orders.html" class="nav-link text-white">
+              <i class="bi bi-bag"></i> Orders
+            </a>
+          </li>
+        </ul>
+
+        <div id="currentUser" class="mt-4 small"></div>
+        <hr class="text-secondary">
+        <div>
+          <button onclick="logout()" class="btn btn-outline-light w-100 rounded-pill">
+            Logout
+          </button>
+        </div>
+      </div>
+
+      <main class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4">
+        <div class="row g-4">
+          <div class="col-md-3 col-sm-6">
+            <a href="shop.html" class="text-decoration-none">
+              <div class="card text-center shadow-sm hover-card">
+                <div class="card-body">
+                  <i class="bi bi-shop display-4 mb-3"></i>
+                  <h5 class="card-title">Shop</h5>
+                  <p class="card-text">Browse products & place orders.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <a href="products.html" class="text-decoration-none">
+              <div class="card text-center shadow-sm hover-card">
+                <div class="card-body">
+                  <i class="bi bi-box-seam display-4 mb-3"></i>
+                  <h5 class="card-title">Products</h5>
+                  <p class="card-text">Manage your inventory.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <a href="customers.html" class="text-decoration-none">
+              <div class="card text-center shadow-sm hover-card">
+                <div class="card-body">
+                  <i class="bi bi-people display-4 mb-3"></i>
+                  <h5 class="card-title">Customers</h5>
+                  <p class="card-text">View & manage customers.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <a href="orders.html" class="text-decoration-none">
+              <div class="card text-center shadow-sm hover-card">
+                <div class="card-body">
+                  <i class="bi bi-card-checklist display-4 mb-3"></i>
+                  <h5 class="card-title">Orders</h5>
+                  <p class="card-text">Check & manage orders.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <footer class="footer bg-light text-black text-center">
+          &copy; 2025 Grill Master. All rights reserved.
+        </footer>
+      </main>
+    </div>
+  </div>
+  
+  <script src="js/sidebar.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
